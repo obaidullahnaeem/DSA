@@ -1,0 +1,11 @@
+PSL2-1,Islamabad United,Quetta Gladiators,10/3/2023,Islamabad United,Rawalpindi
+T1,Babar Azam
+T1,Shadab Khan
+T2,Sarfaraz Ahmed
+END
+PSL1-1,Lahore Qalandars,Karachi Kings,1/2/2023,Lahore Qalandars,Lahore
+T1,Shaheen Afridi
+T1,Babar Azam
+T2,Rizwan
+T2,Imad Wasim
+END

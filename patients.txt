@@ -1,0 +1,2 @@
+1,mo,11,flu,Admitted
+1,ali,1,flu,Discharged

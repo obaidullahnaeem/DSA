@@ -1,0 +1,42 @@
+TASK 1
+1 one for loop
+2:
+best>>  n    for loop gives n, rest gives 1
+avg>>  n     same
+worst>>   not done
+3: it checks using sets which check the duplicate instantly  
+
+TASK 2
+1:time complexity  for loop with conditions so >>  big o(n)
+2:space complexity >> no new memory is taken just adding and if condition big o(1)
+3:for performance len(str(num)), it has to pick number individually and convert it into string but if its small no problem then. 
+
+TASK 3
+1:No repetitive case so simple recursion big o(n) 
+2:It removes the similar cases like to make 3 it will save 3 ways and use it whenever it comes, recursion not runs multiple time for same values only once
+3:Without memo the stack depth would have increased but other than that nothing changes. memo and recursive stack have same big o(n) and are treated as separate blocks so both added and answer is the same     big o(n)
+
+TASK 4
+1:  recursive tree for 5 would be  , first it runs/add 1s when they finish it starts to add 2s>>>>
+1+1+1+1+1
+1+1+1+2
+1+1+2+1
+1+2+1+1
+2+1+1+1
+1+2+2
+2+1+2
+2+2+1
+2: it has 2 branches and no memorization like before so big o(2**n)
+3: memorization help reuse the repeated calls, which helps in time efficiency
+
+TASK 5
+1: so n is halving every recursive call so big o(log n)
+2: in that case it would run for loop with iteration n times so big o(n)
+3: n // 2 with every operation n halves and one stack frame is made to same big o(log n)
+4: due to log n simply as we calculated which is faster than n 
+
+Task 6
+1:  one for loops and the grid building have same time complexity which are adding which is big o(m*n)
+2:  space complexity is m*n because of the list which is made
+3: dp stores and updates the value for each cell so no exponential, memorization simply remembers the data and reuses it so no exponential behavior as seen earlier also
+4: as talked earlier, dp code goes through every cell so no change on performance but if obstacles are increased it will reduce the path but same it will go through every block every time . 

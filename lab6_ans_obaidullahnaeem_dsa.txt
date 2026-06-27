@@ -1,0 +1,58 @@
+QUESTION 1
+1: loop runs (n-1) time , checking against first element "largest".
+2: simple for loop Big(o(n))
+3: for loop with if condition Big(o(n))
+4: time is  O(n) + O(n) so Big(o(n)) 
+   space only print and if condition so Big(o(1))
+
+
+
+QUESTION 3
+
+1: n calls, n stacks then base case stack
+2: big(o(n))
+3: big(o(n))  n num of stacks
+
+
+QUESTION 4
+1: (divided by 2) after every single iteration
+2: log n  
+3: no new memory just if else conditions loop 
+
+QUESTION 5
+1: picture sent in dm
+2: num of calls 5 
+3:big(o(n))
+4: n stacks so big(o(n))
+
+QUESTION 6
+1: calls are n +1 cuz one last is empty base case
+2: make new list of size n so >> n is the cost
+3: bog(o(n**2))
+4: due to recursion is simply big(O(n))
+
+
+QUESTION 7
+1: n = n // 2  halves every iteration
+2:  big(o(log n))
+n / 2^k = 1  or k times
+3: time>>big(o(log n))
+space>> no new memory big(O(1))
+
+QUESTION 8
+1:
+Move disk 1 from A → B
+Move disk 2 from A → C
+Move disk 1 from B → C
+Move disk 3 from A → B
+Move disk 1 from C → A
+Move disk 2 from C → B
+Move disk 1 from A → B
+
+2:  2**n -1  so 7 moves
+3: predicted 15 moves
+4:
+Move n−1 disks from source → auxiliary
+Move largest disk from source → destination
+Move n−1 disks from auxiliary → destination
+5: big(O(2**n))
